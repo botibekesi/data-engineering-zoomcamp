@@ -1,0 +1,59 @@
+schema_version: 2
+content_id: aeeff1c9-a209-4e0e-83bc-d9a98594aaa1
+slug: de-zoomcamp
+title: Data Engineering Zoomcamp
+current_cohort: "2027"
+cohorts:
+  - identifier: "2027"
+    content: root
+  - identifier: "2026"
+    content: cohorts/2026
+    legacy: true
+  - identifier: "2025"
+    content: cohorts/2025
+    legacy: true
+  - identifier: "2024"
+    content: cohorts/2024
+    legacy: true
+  - identifier: "2023"
+    content: cohorts/2023
+    legacy: true
+  - identifier: "2022"
+    content: cohorts/2022
+    legacy: true
+description: |
+  Data Engineering Zoomcamp is a free course that takes you from data engineering basics to building your own data pipelines. You don't need previous data engineering experience.
+
+  The course runs for twelve weeks. You start with Python and SQL, ingestion, and workflow orchestration. Then you move on to warehouses and lakehouses, analytics engineering, AI data platforms, and running pipelines in production.
+
+  You get two attempts to submit the final project, with a week of peer review after each one. You can also take optional workshops on Spark, streaming with Kafka and Flink, Iceberg/Polaris, and Terraform/cloud.
+outcome: Learn data engineering from scratch and build pipelines that move data from sources to a warehouse.
+starting_point: You're new to data engineering and want to understand how production data pipelines fit together.
+project_summary: |-
+  By the end of the course you build your own end-to-end data pipeline. Pick a dataset that interests you, any except the NYC taxi data used in the modules. Load it into a data lake in batch or as a stream, move it into a data warehouse and transform it there. Then show the results on a dashboard with at least two tiles. You can use the tools from the course or alternatives you prefer.
+
+  Other participants score your project on seven criteria. They check the problem description, the cloud setup and infrastructure as code, and data ingestion. They also check the data warehouse, the transformations, the dashboard and how easy the project is to reproduce. To complete the project, you also review three of your peers' projects. You get two attempts: if you miss the first deadline or don't pass, submit again in the second.
+prerequisites: You can write Python and SQL, use the command line, and have some Docker familiarity.
+progression:
+  - heading: Start with Python and SQL
+    description: You can write Python scripts and SQL queries. You'll use both to move data between systems.
+  - heading: Build a data pipeline
+    description: Schedule data imports, load a warehouse and transform the data for analysis.
+  - heading: Present your project
+    description: Choose a dataset and build a pipeline that feeds a dashboard. Your peers review your work.
+urls:
+  repository: https://github.com/DataTalksClub/data-engineering-zoomcamp
+  docs: https://datatalks.club/docs/courses/data-engineering-zoomcamp/
+  faq: https://datatalks.club/faq/data-engineering-zoomcamp.html
+hashtag: dezoomcamp
+published: true
+instructors:
+  - name: Alexey Grigorev
+    url: https://linkedin.com/in/agrigorev
+  - name: Michael Shoemaker
+    url: https://www.linkedin.com/in/michaelshoemaker1/
+  - name: Juan Manuel Perafan
+    url: https://www.linkedin.com/in/jmperafan/
+  - name: Arsalan Noorafkan
+    url: https://www.linkedin.com/in/arsalan0/
+weekly_commitment: Free. Plan for 10 to 15 hours a week during the cohort.
